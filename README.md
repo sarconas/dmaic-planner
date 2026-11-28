@@ -572,7 +572,7 @@ requests, branches and `git log` refer to the private course repository.
 |---|---|---|
 | Jerad Dunne | Annotation rubric owner, domain lead | Wrote the annotation guidelines and adjudicated the 13 tie-break labels; did not label, so that he could adjudicate (dataset card). Committed the data, annotation tool, round review, Phase 2a competition and all Phase 3 work (`git log`). Made the Phase 3 decisions: deploy C2, refit on all 60 items, show honest percentages with one confidence label ([memo](docs/model_choice.md#decisions-2026-11-26)). |
 | Reshu Jain | Data collection pipeline, annotation interface | Labeled round 1 (dataset card). Fixed the annotation tool's help panels (commit `5559294`, PR #30), updated the annotator contact details in every batch (`a9e09a0`), merged PR #31 and committed round-1 review updates (`23dfb5a`). |
-| Shaun Sarcona | Modeling and benchmark lead | Labeled round 1 (dataset card). Merged PR #30 and added the Phase 1a presentation PDF (`git log`). |
+| Shaun Sarcona | Modeling and benchmark lead | Labeled round 1 (dataset card). Merged PR #30 and added the Phase 1a presentation PDF (`git log`). Support for steps as needed. Testing Kaggle and App, Discord submissions and organization. |
 | Bradley Moore | Deployment (Streamlit app and API) | Labeled round 1 (dataset card). Sketched the app and API flow in an early notebook (`notebooks/app_api.ipynb` on branch `App_and_API`, September 2026); the Phase 3 app was built separately. |
 | Turrell Taylor | Modeling and benchmark (with Shaun) | Labeled round 1 from his pilot batch on 2026-09-24 (dataset card). |
 
